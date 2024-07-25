@@ -15,7 +15,7 @@ Juan Eduardo Díaz Rojas
 
 
 Erick Salazar Suarez
-
+Tengo 19 años. Estoy en cuarto semestre de Ingenieria de Sistemas, ingrese a la carrera porque siempre me genero curiosidad el funcionamiento de los dispositivos de informacion, ademas de que tengo gran interes en los SO, y en el estudio de algoritmos (analisis y diseño de algoritmos). Mi rol estara desempeñada en la documentacion e implementacion del codigo. Mis responsibilidades estaran en cumplir con las tareas que se me asignen asi como retroalimentar a mis compañeros de trabajo, para lograr un buen desempeño en la materia, y mantener un ambiente de trabajo agradable y de respeto entre todos los integrantes.
 
 
 
