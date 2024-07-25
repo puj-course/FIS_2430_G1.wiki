@@ -14,7 +14,7 @@ Mi rol en el grupo es entre coordinador e impulsor, mis responsabilidades en el 
 Juan Eduardo Díaz Rojas 
 https://github.com/juanealop
 
-Tengo 20 años,Estoy en quinto semestre de ingenieria de sistemas, tengo fascinacion con todo lo que tiene que ver con el area tecnologica , especificamente en el tema de inteligencia artificial y big data , Mi rol consiste en apoyar a mi equipo aportando ideas, al igual que ejecutandolas y documentadolas.
+Tengo 20 años,Estoy en quinto semestre de ingenieria de sistemas, tengo fascinacion con todo lo que tiene que ver con el area tecnologica , especificamente en el tema de inteligencia artificial y big data , Mi rol consiste en apoyar a mi equipo aportando ideas, al igual que ejecutandolas y documentandolas.
 
 
 Erick Salazar Suarez
