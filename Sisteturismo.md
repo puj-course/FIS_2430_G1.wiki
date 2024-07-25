@@ -1,6 +1,6 @@
-Sisteturismo es un proyecto de software desarrollado por el grupo "Nombre", este software esta enfocado en un sistema de reservas para hospedaje en varias cadenas de hoteles.
+Sisteturismo es un proyecto de software desarrollado por el grupo CodingFuture, este software esta enfocado en un sistema de reservas para hospedaje en varias cadenas de hoteles.
 
-El grupo "nombre" esta conformado por:
+El grupo CodingFuture esta conformado por:
 
 Laura María Lara Calderón
 (https://github.com/user-attachments/assets/854f015c-74fd-4e81-a6aa-a943e7ecee22)
