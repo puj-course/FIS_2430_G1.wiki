@@ -1,3 +1,5 @@
+
+
 Sisteturismo es un proyecto de software desarrollado por el grupo CodingFuture, este software esta enfocado en un sistema de reservas para hospedaje en varias cadenas de hoteles.
 
 El grupo CodingFuture esta conformado por:
@@ -12,8 +14,7 @@ Mi rol en el grupo es entre coordinador e impulsor, mis responsabilidades en el 
 
 
 Juan Eduardo Díaz Rojas 
-https://github.com/juanealop
-
+(https://github.com/user-attachments/assets/af32ef1e-6145-4612-bc94-626d36483d8c)
 Tengo 20 años,Estoy en quinto semestre de ingenieria de sistemas, tengo fascinacion con todo lo que tiene que ver con el area tecnologica , especificamente en el tema de inteligencia artificial y big data , Mi rol consiste en apoyar a mi equipo aportando ideas, al igual que ejecutandolas y documentandolas.
 
 
