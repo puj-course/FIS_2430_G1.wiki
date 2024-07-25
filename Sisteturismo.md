@@ -3,7 +3,7 @@ Sisteturismo es un proyecto de software desarrollado por el grupo "Nombre", este
 El grupo "nombre" esta conformado por:
 
 Laura María Lara Calderón
-(https://github.com/user-attachments/assets/54b306d6-c451-4850-bdb7-96415906e158)
+(https://github.com/user-attachments/assets/854f015c-74fd-4e81-a6aa-a943e7ecee22)
 
 Tengo 18 años, voy en cuarto semestre de ingenieria de sistemas, desde el 2017 juego voleibol y fui parte de la seleccion de la universidad, actualmente soy parte de la seleccion de la facultad de ingenieria.
 Mi rol en el grupo es entre coordinador e impulsor, mis responsabilidades en el grupo son apoyar y construir el trabajo teniendo en cuenta los aportes de mis compañeros y las correciones del profesor.
@@ -16,6 +16,7 @@ Erick Salazar Suarez
 
 
 Jan Marco Muñoz Pineda
+
 
 
 
