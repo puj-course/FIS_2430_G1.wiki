@@ -16,3 +16,5 @@ Erick Salazar Suarez
 
 Jan Marco Muñoz Pineda
 
+Tengo 21 años, estoy en cuarto semestre de ingenería de sistemas, contando un poco más de mi vida me gusta el cine, los videojuegos y el fútbol. Entre a esta carrera por que siempre me intereso mucho el tema computacional y tecnológico.
+
