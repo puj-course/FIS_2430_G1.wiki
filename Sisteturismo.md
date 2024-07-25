@@ -16,5 +16,6 @@ Erick Salazar Suarez
 
 
 Jan Marco Muñoz Pineda
+
 Tengo 21 años, estoy en cuarto semestre de ingenería de sistemas, contando un poco más de mi vida me gusta el cine, los videojuegos y el fútbol. Entre a esta carrera por que siempre me intereso mucho el tema computacional y tecnológico.
-Mi rol en el grupo sera el de investigar recursos utiles para el desarrollo del proyecto y cohesionador estando dispobnible para mis compañeros, en caso de necesitar apoyo en algun punto del desarrollo. Mis responsabilidades seran la colaboración en equipo, escuchar a mis compañeros y aportar en todo lo que me sea pedido.
+Mi rol en el grupo sera el de investigar recursos utiles para el desarrollo del proyecto y cohesionador estando dispobnible para mis compañeros, en caso de necesitar apoyo en algun punto del desarrollo. Mis responsabilidades seran la colaboración en equipo, escuchar a mis compañeros y realizar mi trabajo con buena calidad y eficiencia.
